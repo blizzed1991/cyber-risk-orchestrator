@@ -1,2 +1,12 @@
 # cyber-risk-orchestrator
-A Next.js cybersecurity risk orchestration web application.
+
+A production-oriented Next.js cybersecurity risk orchestration dashboard.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
